@@ -12,8 +12,8 @@ def text_to_embeddings(chunks):
         model ="gemini-embedding-2-preview",
         google_api_key =api_key
     )
-    embeddings = []
-    for chunk in chunks:
-        embedding = embedding_model.embed_documents(chunk)
+    # embeddings = []
+    # for chunk in chunks:
+    embeddings = embedding_model.embed_documents(chunks)
         # embeddings.append(embedding)
     return embeddings
